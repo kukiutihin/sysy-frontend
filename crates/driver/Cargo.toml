@@ -1,0 +1,11 @@
+[package]
+name = "compiler"
+
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+diagnostics = {path = "../diagnostics"}
+lexer = {path = "../lexer"}
+parser = {path = "../parser"}
+semantic = {path = "../semantic"}
